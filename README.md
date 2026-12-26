@@ -1,6 +1,6 @@
 # Nikhil Tamta
 
-M.Tech student at **IIT Delhi** studying Telecommunication Technology & Management. I work with Python and C++ and am interested in computer vision, image retrieval and applied machine learning.
+M.Tech student at **IIT Delhi**. I work with Python and C++ and am interested in computer vision, image retrieval and applied machine learning.
 
 [LinkedIn](https://www.linkedin.com/in/nikhil-tamta-a90550216/) · [C++ problem solving](https://github.com/nikhiltamta1852004-ops/DSA)
 
